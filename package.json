@@ -1,0 +1,16 @@
+{
+  "name": "arcade-game-template",
+  "version": "1.0.0",
+  "description": "Phaser arcade game template - no restrictions",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:old": "tsx --watch dev-server.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^7.1.12"
+  }
+}
